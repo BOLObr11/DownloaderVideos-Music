@@ -11,6 +11,9 @@ Um baixador de músicas simples e eficiente feito em Python.
 - Python 3
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp)
 
+## 🛠️ Requisitos
+- Ter o yt-dlp, use o comando: `pip install yt-dlp` (caso esteja no VSCODE)
+
 ## 📦 Como gerar o executável
 Se quiser gerar seu próprio .exe, use o comando:
 `pyinstaller main.spec`
